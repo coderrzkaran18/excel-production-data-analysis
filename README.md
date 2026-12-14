@@ -21,8 +21,9 @@ An Excel-based data analytics project focused on analyzing production data and d
 Microsoft Excel | VLOOKUP | Pivot Tables | Pivot Charts | Slicers
 
 ## Files
-- `Production_Data_Analysis.xlsx` – Data cleaning, transformation and Pivot Tables.
-- `Production_Dashboard.xlsx` – Interactive Excel Dashboard.
+
+- [Production Dashboard](./Production_dashboard.png)
+- [Data Analysis & Pivot Tables](./Production_Data_Analysis.xlsx)
 
 ## Author
 **Karan Kumar Chauhan**
